@@ -1,0 +1,22 @@
+{
+  "name": "wakeword-detection",
+  "version": "0.1.2",
+  "main": "node/index.js",
+  "bin": {
+    "wakeword-detection": "scripts/setup_models.js"
+  },
+  "exports": {
+    ".": "./node/index.js"
+  },
+  "scripts": {
+    "start": "node examples/manual_sdk_test.js",
+    "test": "node examples/manual_sdk_test.js",
+    "verify": "node node/bootstrap.js --validate-layout",
+    "setup-models": "node scripts/setup_models.js",
+    "postinstall": "node node/bootstrap.js --validate-layout"
+  },
+  "dependencies": {
+    "node-fetch": "^2.6.9",
+    "ws": "^8.21.0"
+  }
+}
